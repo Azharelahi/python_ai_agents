@@ -17,7 +17,7 @@ def suggest_menu(occasion: str) -> str:
     elif occasion == "superhero":
         return "Buffet with high-energy and healthy food."
     else:
-        return "Boss Azhar will make the menu himself."
+        return "Boss Azhar will make the menu himself for this occasion."
 
 
 # Connect to your locally running Ollama model
